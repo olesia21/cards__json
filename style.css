@@ -1,0 +1,60 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body{
+    background: rgb(168, 168, 219);
+}
+
+
+.container{
+max-width: 900px;
+width: 100%;
+margin: 0 auto;
+padding: 20px 0;
+}
+.main__box {
+    position: relative;
+    background: rgba(124,124,135,0.5);
+    border-radius: 10px;
+    padding: 20px;
+    transition: 0.3s ease;
+  }
+
+
+
+  .main__box:hover {
+    transform: translateY(-5px);
+    border: 1px solid #a2abdd;
+  }
+.main__div {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+.div__name {
+    font-size: 18px;
+    color: #5c69e1;
+    margin-bottom: 10px;
+  }
+  
+  .div__email {
+    font-size: 14px;
+    color: #cfd3ff;
+    margin-bottom: 10px;
+    cursor: pointer;
+    text-decoration: underline;
+  }
+  
+  .div__body {
+    font-size: 13px;
+    color: #232640;
+
+  }  
+  .main__box:hover {
+    transition: 0.3s;
+    transform: rotate(2deg) ;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  }
